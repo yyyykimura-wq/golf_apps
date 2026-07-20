@@ -3,112 +3,112 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#102f29" />
+    <meta name="theme-color" content="#f2eee4" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
-    <meta name="description" content="方向とパワーを決めて遊ぶ2Dゴルフゲーム" />
-    <title>POCKET FAIRWAY | 2Dゴルフゲーム</title>
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="./game.js" defer></script>
+    <meta
+      name="description"
+      content="ブラウザですぐ遊べる、小さなゲームとツールのコレクション"
+    />
+    <title>Tiny Playground | Mini Apps</title>
+    <link rel="stylesheet" href="./assets/portal.css" />
   </head>
   <body>
     <div class="page-shell">
       <header class="site-header">
-        <a class="brand" href="./" aria-label="Pocket Fairway ホーム">
-          <span class="brand-mark" aria-hidden="true">●</span>
-          <span>POCKET FAIRWAY</span>
+        <a class="brand" href="./" aria-label="Tiny Playground ホーム">
+          <span class="brand-mark" aria-hidden="true">T</span>
+          <span>TINY PLAYGROUND</span>
         </a>
-        <span class="private-badge">PRIVATE LINK</span>
+        <span class="status-badge"><span aria-hidden="true"></span> NO TRACKING</span>
       </header>
 
       <main>
-        <section class="intro" aria-labelledby="page-title">
-          <div>
-            <p class="eyebrow">ONE HOLE GOLF</p>
-            <h1 id="page-title">狙って、決めて、<br />ナイスショット。</h1>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow">SMALL APPS, QUICK FUN</p>
+            <h1 id="page-title">ちょっと遊べる、<br />小さな実験室。</h1>
+            <p class="lead">
+              インストール不要。気になったカードを選んで、ブラウザですぐに始められます。
+            </p>
           </div>
-          <p class="lead">
-            方向とパワーを調整するだけの、気軽な2Dゴルフ。池とバンカーを避けて、少ない打数でカップを狙おう。
-          </p>
-        </section>
-
-        <section class="game-card" aria-labelledby="game-title">
-          <h2 class="sr-only" id="game-title">Pocket Fairway ゲーム画面</h2>
-          <div class="scorebar">
-            <div class="score-item">
-              <span>HOLE</span>
-              <strong>1</strong>
+          <div class="hero-note" aria-label="サイト情報">
+            <span class="note-number">01</span>
+            <div>
+              <strong>公開中のアプリ</strong>
+              <p>これから少しずつ追加していきます。</p>
             </div>
-            <div class="score-item">
-              <span>PAR</span>
-              <strong>3</strong>
-            </div>
-            <div class="score-item">
-              <span>SHOT</span>
-              <strong id="stroke-value">0</strong>
-            </div>
-            <div class="score-item distance-item">
-              <span>TO PIN</span>
-              <strong id="distance-value">— m</strong>
-            </div>
-            <button class="reset-button" id="reset-hole" type="button">最初から</button>
-          </div>
-
-          <div class="course-wrap">
-            <canvas id="course" width="960" height="600" aria-label="ゴルフコース"></canvas>
-            <div class="lie-badge" id="lie-badge">TEE</div>
-            <div class="result-panel" id="result-panel" hidden>
-              <p class="eyebrow">HOLE OUT</p>
-              <p class="result-name" id="result-name">PAR</p>
-              <p class="result-copy" id="result-copy">3打でホールアウト</p>
-              <button id="play-again" type="button">もう一度プレイ</button>
-            </div>
-          </div>
-
-          <div class="controls">
-            <div class="control-group">
-              <div class="control-heading">
-                <label for="direction">方向</label>
-                <output id="direction-output" for="direction">0°</output>
-              </div>
-              <input id="direction" type="range" min="-45" max="45" step="1" value="0" />
-              <div class="range-labels"><span>左</span><span>ピン方向</span><span>右</span></div>
-            </div>
-
-            <div class="control-group power-group">
-              <div class="control-heading">
-                <label for="power">パワー</label>
-                <output id="power-output" for="power">72%</output>
-              </div>
-              <input id="power" type="range" min="15" max="100" step="1" value="72" />
-              <div class="range-labels"><span>弱</span><span>強</span></div>
-            </div>
-
-            <button class="shot-button" id="shot-button" type="button">
-              <span>SHOT</span>
-              <small>ボールを打つ</small>
-            </button>
-          </div>
-
-          <div class="status-row">
-            <p id="game-status" aria-live="polite">方向とパワーを決めてショット！</p>
-            <p class="keyboard-hint">← → 方向　↑ ↓ パワー　Space ショット</p>
           </div>
         </section>
 
-        <section class="tips" aria-labelledby="tips-title">
-          <div>
-            <p class="eyebrow">CADDIE'S NOTE</p>
-            <h2 id="tips-title">コース攻略メモ</h2>
+        <section class="app-section" aria-labelledby="apps-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">APPS</p>
+              <h2 id="apps-title">アプリを選ぶ</h2>
+            </div>
+            <p>すべて無料・アカウント登録なし</p>
           </div>
-          <ul>
-            <li><span class="tip-number">01</span><p>白い点線が予想方向。パワーを上げるほど遠くへ飛びます。</p></li>
-            <li><span class="tip-number">02</span><p>池に入ると1打罰。バンカーからは飛距離が落ちます。</p></li>
-            <li><span class="tip-number">03</span><p>カップの近くでは弱めのショットが成功のコツです。</p></li>
-          </ul>
+
+          <div class="app-grid">
+            <a class="app-card golf-card" href="./apps/golf/">
+              <div class="card-visual golf-visual" aria-hidden="true">
+                <span class="sun"></span>
+                <span class="fairway"></span>
+                <span class="green"></span>
+                <span class="flag"></span>
+                <span class="ball"></span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>GAME 01</span>
+                  <span class="live-label">PLAY NOW</span>
+                </div>
+                <h3>Pocket Fairway</h3>
+                <p>方向とパワーを決めてカップを狙う、シンプルな2Dゴルフ。</p>
+                <span class="card-action">ゲームを開く <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <article class="app-card upcoming-card" aria-label="次のアプリは準備中です">
+              <div class="card-visual upcoming-visual" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>NEXT APP</span>
+                  <span>IN PROGRESS</span>
+                </div>
+                <h3>Coming soon</h3>
+                <p>次のミニゲームや便利ツールを、この場所に追加していきます。</p>
+                <span class="card-action muted">準備中</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="about" aria-labelledby="about-title">
+          <div>
+            <p class="eyebrow">ABOUT</p>
+            <h2 id="about-title">軽く、シンプルに。</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              このサイトのアプリは、HTML・CSS・JavaScriptを中心に作られています。
+              外部サービスへのデータ送信や、ユーザー追跡は行いません。
+            </p>
+            <dl>
+              <div><dt>INSTALL</dt><dd>不要</dd></div>
+              <div><dt>ACCOUNT</dt><dd>不要</dd></div>
+              <div><dt>DEVICE</dt><dd>PC / Mobile</dd></div>
+            </dl>
+          </div>
         </section>
       </main>
 
-      <footer>スコアや個人情報は送信・保存しません。</footer>
+      <footer>
+        <span>TINY PLAYGROUND</span>
+        <span>Made for small breaks.</span>
+      </footer>
     </div>
   </body>
 </html>

@@ -1,38 +1,66 @@
-# Pocket Fairway
+# Tiny Playground
 
-方向とパワーを決めて遊ぶ、依存ライブラリなしの2Dゴルフゲームです。GitHub Pagesへそのまま公開できます。
+複数の小さな静的アプリを、1つのGitHub Pagesサイトで公開するためのプロジェクトです。
+
+## 現在のアプリ
+
+- **Pocket Fairway** — 方向とパワーを決めて遊ぶ2Dゴルフゲーム
 
 ## フォルダー構成
 
-- `docs/index.html` — 画面
-- `docs/styles.css` — デザイン
-- `docs/game.js` — ゲーム処理
-- `.github/workflows/deploy-pages.yml` — GitHub Pages自動公開
+```text
+docs/
+├─ index.html              # アプリ一覧トップページ
+├─ .nojekyll               # GitHub PagesのJekyll処理を無効化
+├─ assets/
+│  └─ portal.css           # トップページ用CSS
+└─ apps/
+   └─ golf/
+      ├─ index.html
+      ├─ styles.css
+      └─ game.js
+```
 
-## ローカル確認
+`.github/workflows/deploy-pages.yml`は、`main`ブランチがGitHubへPushされたときに`docs/`全体をGitHub Pagesへ公開します。
 
-`docs/index.html`をブラウザで直接開くだけで遊べます。ビルドや開発サーバーは不要です。
+## ローカルで確認する
 
-## Gitと公開の流れ
+トップページは`docs/index.html`、ゴルフゲームは`docs/apps/golf/index.html`をブラウザで直接開いて確認できます。ビルドや開発サーバーは不要です。
 
-1. PC内のファイルを編集する（この時点では外部に出ない）
-2. `git add`で次の記録対象を選ぶ
-3. `git commit`で変更のスナップショットを作る
-4. `git push`でGitHubリポジトリへ送る
-5. `main`へのpushを検知したGitHub Actionsが`docs/`をGitHub Pagesへ公開する
+## 新しいアプリを追加する
 
-最初は`main`ブランチ1本で運用し、大きな改修時だけ作業ブランチを使う方針です。
+1. `docs/apps/`の下に、アプリ名のフォルダーを作ります。
+2. その中へ`index.html`と必要なCSS・JavaScriptを置きます。
+3. `docs/index.html`のアプリ一覧にカードとリンクを追加します。
+4. ローカルで動作を確認します。
+5. GitHub Desktopで変更をCommitし、公開してよければPushします。
 
-## GitHub Pagesの初回設定
+例：
 
-1. GitHubで新しいリポジトリを作成し、このフォルダーをpushします。
-2. リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。
-3. **Actions** タブで `Deploy golf game to GitHub Pages` が成功したら公開完了です。
+```text
+docs/apps/reaction/
+├─ index.html
+├─ styles.css
+└─ game.js
+```
 
-URLは通常 `https://<ユーザー名>.github.io/<リポジトリ名>/` になります。
+トップページからのリンクは`./apps/reaction/`です。
 
-## 検索とアクセス制限
+## Gitの運用方針
 
-全ページに`noindex`を指定しているため、指示に従う主要検索エンジンには掲載されない設計です。ただし通常のGitHub Pagesは公開サイトであり、URLを知る人だけに技術的に限定する認証機能はありません。Publicリポジトリではソースも公開されます。
+- `main`は常に公開可能な完成版にします。
+- 小さな文言修正は`main`で作業して構いません。
+- 新アプリや大きな変更は、GitHub Desktopで作業ブランチを作ります。
+- 変更内容ごとに小さくCommitします。
+- 完成後に`main`へ統合し、PushするとPagesが更新されます。
 
-厳密な非公開が必要な場合は、次の段階でGitHub Enterprise Cloudのprivate Pages、認証付きホスティング、または共有リンクを検証するサーバー方式を比較して選びます。機密情報やAPIキーは、どの方式を選ぶまでの間も置かないでください。
+推奨ブランチ名：
+
+- `app/reaction-game`
+- `app/puzzle-game`
+- `feature/update-portal`
+- `fix/golf-mobile-layout`
+
+## 検索と公開範囲
+
+ページには`noindex`を指定していますが、通常のGitHub Pagesは公開サイトです。URLによる完全なアクセス制限ではありません。機密情報やAPIキーは配置しないでください。
