@@ -5,110 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f2eee4" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
-    <meta
-      name="description"
-      content="ブラウザですぐ遊べる、小さなゲームとツールのコレクション"
-    />
-    <title>Tiny Playground | Mini Apps</title>
+    <meta name="description" content="ブラウザで遊べるアプリ一覧" />
+    <title>golf_apps | アプリ一覧</title>
     <link rel="stylesheet" href="./assets/portal.css" />
   </head>
   <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <a class="brand" href="./" aria-label="Tiny Playground ホーム">
-          <span class="brand-mark" aria-hidden="true">T</span>
-          <span>TINY PLAYGROUND</span>
-        </a>
-        <span class="status-badge"><span aria-hidden="true"></span> NO TRACKING</span>
-      </header>
+    <main class="page-shell">
+      <section class="app-section" aria-labelledby="apps-title">
+        <div class="section-heading">
+          <p class="eyebrow">APPS</p>
+          <h1 id="apps-title">アプリを選ぶ</h1>
+        </div>
 
-      <main>
-        <section class="hero" aria-labelledby="page-title">
-          <div class="hero-copy">
-            <p class="eyebrow">SMALL APPS, QUICK FUN</p>
-            <h1 id="page-title">ちょっと遊べる、<br />小さな実験室。</h1>
-            <p class="lead">
-              インストール不要。気になったカードを選んで、ブラウザですぐに始められます。
-            </p>
-          </div>
-          <div class="hero-note" aria-label="サイト情報">
-            <span class="note-number">01</span>
-            <div>
-              <strong>公開中のアプリ</strong>
-              <p>これから少しずつ追加していきます。</p>
+        <div class="app-grid">
+          <a class="app-card" href="./apps/test_app/index.html">
+            <div class="card-visual golf-visual" aria-hidden="true">
+              <span class="sun"></span>
+              <span class="fairway"></span>
+              <span class="green"></span>
+              <span class="flag"></span>
+              <span class="ball"></span>
             </div>
-          </div>
-        </section>
-
-        <section class="app-section" aria-labelledby="apps-title">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">APPS</p>
-              <h2 id="apps-title">アプリを選ぶ</h2>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>APP 01</span>
+                <span class="live-label">PLAY NOW</span>
+              </div>
+              <h2>test_app</h2>
+              <p>方向とパワーを決めてカップを狙う、シンプルな2Dゴルフ。</p>
+              <span class="card-action">アプリを開く <span aria-hidden="true">→</span></span>
             </div>
-            <p>すべて無料・アカウント登録なし</p>
-          </div>
+          </a>
 
-          <div class="app-grid">
-            <a class="app-card golf-card" href="./apps/golf/">
-              <div class="card-visual golf-visual" aria-hidden="true">
-                <span class="sun"></span>
-                <span class="fairway"></span>
-                <span class="green"></span>
-                <span class="flag"></span>
-                <span class="ball"></span>
+          <article class="app-card upcoming-card" aria-label="次のアプリは準備中です">
+            <div class="card-visual upcoming-visual" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>NEXT APP</span>
+                <span>IN PROGRESS</span>
               </div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <span>GAME 01</span>
-                  <span class="live-label">PLAY NOW</span>
-                </div>
-                <h3>Pocket Fairway</h3>
-                <p>方向とパワーを決めてカップを狙う、シンプルな2Dゴルフ。</p>
-                <span class="card-action">ゲームを開く <span aria-hidden="true">→</span></span>
-              </div>
-            </a>
-
-            <article class="app-card upcoming-card" aria-label="次のアプリは準備中です">
-              <div class="card-visual upcoming-visual" aria-hidden="true">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <span>NEXT APP</span>
-                  <span>IN PROGRESS</span>
-                </div>
-                <h3>Coming soon</h3>
-                <p>次のミニゲームや便利ツールを、この場所に追加していきます。</p>
-                <span class="card-action muted">準備中</span>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="about" aria-labelledby="about-title">
-          <div>
-            <p class="eyebrow">ABOUT</p>
-            <h2 id="about-title">軽く、シンプルに。</h2>
-          </div>
-          <div class="about-copy">
-            <p>
-              このサイトのアプリは、HTML・CSS・JavaScriptを中心に作られています。
-              外部サービスへのデータ送信や、ユーザー追跡は行いません。
-            </p>
-            <dl>
-              <div><dt>INSTALL</dt><dd>不要</dd></div>
-              <div><dt>ACCOUNT</dt><dd>不要</dd></div>
-              <div><dt>DEVICE</dt><dd>PC / Mobile</dd></div>
-            </dl>
-          </div>
-        </section>
-      </main>
-
-      <footer>
-        <span>TINY PLAYGROUND</span>
-        <span>Made for small breaks.</span>
-      </footer>
-    </div>
+              <h2>Coming soon</h2>
+              <p>次のアプリを追加予定です。</p>
+              <span class="card-action muted">準備中</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
   </body>
 </html>

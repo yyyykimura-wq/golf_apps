@@ -1,10 +1,10 @@
-# Tiny Playground
+# golf_apps
 
 複数の小さな静的アプリを、1つのGitHub Pagesサイトで公開するためのプロジェクトです。
 
 ## 現在のアプリ
 
-- **Pocket Fairway** — 方向とパワーを決めて遊ぶ2Dゴルフゲーム
+- **test_app** — 方向とパワーを決めて遊ぶ2Dゴルフゲーム
 
 ## フォルダー構成
 
@@ -15,7 +15,7 @@ docs/
 ├─ assets/
 │  └─ portal.css           # トップページ用CSS
 └─ apps/
-   └─ golf/
+   └─ test_app/
       ├─ index.html
       ├─ styles.css
       └─ game.js
@@ -25,7 +25,7 @@ docs/
 
 ## ローカルで確認する
 
-トップページは`docs/index.html`、ゴルフゲームは`docs/apps/golf/index.html`をブラウザで直接開いて確認できます。ビルドや開発サーバーは不要です。
+トップページは`docs/index.html`、ゴルフゲームは`docs/apps/test_app/index.html`をブラウザで直接開いて確認できます。ビルドや開発サーバーは不要です。
 
 ## 新しいアプリを追加する
 
@@ -44,7 +44,7 @@ docs/apps/reaction/
 └─ game.js
 ```
 
-トップページからのリンクは`./apps/reaction/`です。
+トップページからのリンクは`./apps/reaction/index.html`です。`index.html`まで明記すると、GitHub Pages上だけでなくローカルでファイルを直接開いた場合にも動作します。
 
 ## Gitの運用方針
 
@@ -57,9 +57,8 @@ docs/apps/reaction/
 推奨ブランチ名：
 
 - `app/reaction-game`
-- `app/puzzle-game`
 - `feature/update-portal`
-- `fix/golf-mobile-layout`
+- `fix/test-app-mobile-layout`
 
 ## 検索と公開範囲
 

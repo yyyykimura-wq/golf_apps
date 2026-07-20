@@ -202,7 +202,7 @@
     const baseAngle = Math.atan2(HOLE.y - ball.y, HOLE.x - ball.x);
     const angle = baseAngle + degreesToRadians(Number(directionInput.value));
     const power = Number(powerInput.value) / 100;
-    const range = (48 + power * 420) * lieRangeFactor();
+    const range = (power * 1000) * lieRangeFactor();
     return { angle, range };
   }
 
